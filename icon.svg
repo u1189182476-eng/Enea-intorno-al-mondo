@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+  <title>Enea</title>
+  <rect width="512" height="512" fill="#ffc81f"/>
+  <path fill="#ffdb63" d="M256 256L640 256L588.500 448ZM256 256L448 588.500L256 640ZM256 256L64 588.500L-76.500 448ZM256 256L-128 256L-76.500 64ZM256 256L64 -76.500L256 -128ZM256 256L448 -76.500L588.500 64Z"/>
+  <g transform="translate(231 590) scale(5)" stroke="#2b1a2e" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+    <!-- maglietta -->
+    <path fill="#e3262c" d="M-12 -55Q0 -57 13 -55Q28 -51 31 -34L36 -6H-36L-31 -34Q-28 -51 -12 -55Z"/>
+    <path fill="none" stroke-width="2.400" d="M-19 -34L-20 -8M21 -34L22 -8"/>
+    <path fill="#fff" stroke="#ffc81f" stroke-width="4.200" paint-order="stroke" d="M-6.500 -49H9.500V-44H-.500V-40.500H7.500V-35.500H-.500V-32H9.500V-27H-6.500Z"/>
+    <!-- capelli e viso -->
+    <path fill="#43261a" d="M-15 -84Q-28 -72 -22 -58L-17 -62L-15 -54L-9 -60L-4 -55L4 -70Z"/>
+    <ellipse cx="3" cy="-70" rx="20.500" ry="18.500" fill="#f8caa0"/>
+    <path fill="#43261a" stroke="none" d="M-17 -82Q-19 -70 -13 -65L-9 -71L-5 -68Q-3 -76 4 -80L9 -76L13 -81Z"/>
+    <ellipse cx="-10" cy="-65" rx="4.500" ry="5.500" fill="#f8caa0" stroke-width="2.500"/>
+    <g stroke="none" fill="#f06e64" opacity=".45"><ellipse cx="1" cy="-60" rx="4.500" ry="3"/><ellipse cx="20" cy="-60" rx="3" ry="2.700"/></g>
+    <!-- occhi -->
+    <g fill="#fff" stroke-width="2"><ellipse cx="6.500" cy="-69" rx="5.400" ry="7.300"/><ellipse cx="17.500" cy="-69" rx="4.700" ry="7.300"/></g>
+    <g stroke="none">
+      <g fill="#6b3d1c"><ellipse cx="7.700" cy="-68" rx="3.500" ry="4.600"/><ellipse cx="18.700" cy="-68" rx="3.500" ry="4.600"/></g>
+      <g fill="#1c0f0a"><ellipse cx="8" cy="-67.500" rx="2" ry="2.900"/><ellipse cx="19" cy="-67.500" rx="2" ry="2.900"/></g>
+      <g fill="#fff"><circle cx="6.700" cy="-70" r="1.500"/><circle cx="17.700" cy="-70" r="1.500"/></g>
+    </g>
+    <path fill="none" stroke="#c98558" stroke-width="2.200" d="M25 -66.400Q27.500 -64 23.700 -61.400"/>
+    <path fill="#8c2230" stroke-width="2" d="M7 -60Q13 -58.500 19 -60Q18 -52 13 -52.500Q8 -53 7 -60Z"/>
+    <!-- cappello -->
+    <path fill="#e3262c" d="M-19 -79C-20 -103 20 -108 24 -81Q3 -86 -19 -79Z"/>
+    <path fill="none" stroke="#ff8278" stroke-width="3.200" d="M-12 -88Q-7 -98 3 -99"/>
+    <path fill="#c01a22" d="M2 -84Q26 -90 39 -79Q41 -75 35 -76Q20 -81 2 -78.500Z"/>
+    <ellipse cx="2" cy="-101.500" rx="3.200" ry="2.200" fill="#c01a22" stroke-width="2.200"/>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+{
+  "name": "La Nuova Eneide",
+  "short_name": "Enea",
+  "description": "Un platform 2D per bambini: corri con Enea da Roma a Tokyo attraverso 8 città, rispondi ai quiz e sfida i boss della storia.",
+  "lang": "it",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "landscape",
+  "background_color": "#173a8c",
+  "theme_color": "#173a8c",
+  "categories": ["games", "education", "kids"],
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.svg",
+      "sizes": "192x192 512x512 any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
