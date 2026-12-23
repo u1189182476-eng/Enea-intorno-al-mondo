@@ -1,0 +1,9 @@
+{
+  "name": "enea-intorno-al-mondo",
+  "version": "2.0.0",
+  "private": true,
+  "description": "La Nuova Eneide - Platform 2D PWA per browser",
+  "scripts": {
+    "build": "node build-icons.js"
+  }
+}

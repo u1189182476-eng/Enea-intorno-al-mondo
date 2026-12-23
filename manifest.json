@@ -4,7 +4,8 @@
   "description": "Un platform 2D per bambini: corri con Enea da Roma a Tokyo attraverso 8 città, rispondi ai quiz e sfida i boss della storia.",
   "lang": "it",
   "dir": "ltr",
-  "start_url": "./index.html",
+  "id": "./",
+  "start_url": "./",
   "scope": "./",
   "display": "fullscreen",
   "display_override": ["fullscreen", "standalone"],
@@ -14,16 +15,16 @@
   "categories": ["games", "education", "kids"],
   "icons": [
     {
-      "src": "./icon.svg",
-      "sizes": "192x192 512x512 any",
-      "type": "image/svg+xml",
-      "purpose": "any"
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
     },
     {
-      "src": "./icon.svg",
-      "sizes": "192x192 512x512 any",
-      "type": "image/svg+xml",
-      "purpose": "maskable"
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
     }
   ]
 }
